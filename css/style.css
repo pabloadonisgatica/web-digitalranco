@@ -1,0 +1,23 @@
+body{ font-family:'Plus Jakarta Sans', sans-serif; background:#030053; color:#fff; }
+  .display{ font-family:'Plus Jakarta Sans', sans-serif; font-weight:600; }
+  .mono{ font-family:'Plus Jakarta Sans', sans-serif; letter-spacing:0.06em; }
+  .grid-bg{
+    background-image:
+      linear-gradient(to right, #141066 1px, transparent 1px),
+      linear-gradient(to bottom, #141066 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+  .fade-mask{
+    -webkit-mask-image: radial-gradient(ellipse 900px 500px at 20% 0%, black 40%, transparent 75%);
+    mask-image: radial-gradient(ellipse 900px 500px at 20% 0%, black 40%, transparent 75%);
+  }
+  html{ scroll-behavior:smooth; }
+  ::selection{ background:#4F49E5; color:#fff; }
+  .logo-block{
+    position:absolute;
+    border-radius:6px;
+    will-change: transform, opacity;
+  }
+  .hero-logo-blocks-container{
+    position:relative;
+  }
